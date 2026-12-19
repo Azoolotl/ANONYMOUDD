@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "theanonymous",
+  "version": "\u0024{version}",
+  "name": "The Anonymous",
+  "description": "Build scaffold for The Anonymous Fabric mod. Gameplay source has not been added yet.",
+  "authors": ["The Anonymous project"],
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": "*"
+  }
+}
