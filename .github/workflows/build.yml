@@ -32,6 +32,10 @@ jobs:
           unzip -q the-anonymous-source.zip -d "$RUNNER_TEMP/anonymous-source"
           test -d "$RUNNER_TEMP/anonymous-source/the-anonymous/src/main/java"
           cp -a "$RUNNER_TEMP/anonymous-source/the-anonymous/." "$GITHUB_WORKSPACE/"
+          # Apply version-specific fixes stored in the repository, after archive extraction.
+          if [ -d .github/patches/src ]; then
+            cp -a .github/patches/src/. "$GITHUB_WORKSPACE/src/"
+          fi
           # The archived project pinned an older Loom snapshot. Its Minecraft 1.21.11
           # cache metadata requires at least Loom 1.15.4.
           sed -i 's/^loom_version=.*/loom_version=1.15.4/' gradle.properties
