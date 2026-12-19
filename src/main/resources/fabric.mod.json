@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "theanonymous",
-  "version": "\u0024{version}",
+  "version": "${version}",
   "name": "The Anonymous",
   "description": "Build scaffold for The Anonymous Fabric mod. Gameplay source has not been added yet.",
   "authors": ["The Anonymous project"],
